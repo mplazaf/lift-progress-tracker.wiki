@@ -4,4 +4,4 @@ Este sistema está diseñado para registrar pesos y repeticiones semana a semana
 Aquí encontrarás la guía completa sobre arquitectura, instalación, uso y manuales para desarrolladores.
  
 ## Índice
-* [Modelo de dominio](Modelo de Dominio)
+1. [Modelo de dominio](Modelo-de-Dominio)
