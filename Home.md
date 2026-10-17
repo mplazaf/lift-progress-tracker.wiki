@@ -5,3 +5,4 @@ Aquí encontrarás la guía completa sobre arquitectura, instalación, uso y man
  
 ## Índice
 1. [Modelo de dominio](Modelo-de-Dominio)
+2. [Historias de Usuario](Historias-de-Usuario)
