@@ -1,3 +1,1 @@
-![al
-<img width="632" height="458" alt="modelodominio drawio" src="https://github.com/user-attachments/assets/5d203b8c-97bd-4a8b-9946-a3ad7ce5cd74" />
-t](url)
+<img width="632" height="458" alt="modelodominio drawio" src="https://github.com/user-attachments/assets/b53c8b82-713a-4789-baa4-5162db7b6639" />
